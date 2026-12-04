@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/build-feed.mjs",
+    "build": "bash build-catalog.sh",
     "test": "node --test"
   }
 }
